@@ -3,3 +3,6 @@ Wafer 是腾讯云面向广大开发者提供的小程序开发全栈资源套�
 
 # 服务介绍
 Wafer 提供两个小程序服务。
+`function a(){
+   console.log('sss')
+}`
